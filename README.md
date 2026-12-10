@@ -15,14 +15,14 @@ My journey into software development began with curiosity and has since evolved 
 
 ---
 
-📫 **Reach me at**: anaschaudry2002@gmail.com  
-🌐 **Portfolio**: [anasch.netlify.app](https://anasch.netlify.app)  
+📫 **Reach me at**: anas@devynor.com
+🌐 **Portfolio**: [anas.devynor.com](https://anas.devynor.com)  
 💬 **Let’s talk about**: MERN Stack, Next.js, Firebase, Supabase, PostgreSQL, LLM's
 🔗 **Connect with me**:  
 - [LinkedIn](https://linkedin.com/in/anas%20ch)  
 - [Stack Overflow](https://stackoverflow.com/users/23267716)  
 - [Facebook](https://fb.com/webix%20anas)  
-- [Instagram](https://instagram.com/webix_info)  
+- [Instagram](https://instagram.com/webix_inf)  
 
 ---
 
